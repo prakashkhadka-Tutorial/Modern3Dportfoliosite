@@ -232,7 +232,7 @@ const Navbar = ({ activeSection }) => {
               <WhatsAppIcon className="w-4 h-4" />
             </a>
             <a
-              href="mailto:prakashxeetr37@gmail.com"
+              href="mailto:prakashxeetry37@gmail.com"
               aria-label="Send email to Prakash Khadka"
               className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-zinc-400 hover:text-white transition-all active:scale-90"
             >
