@@ -226,7 +226,7 @@ const Hero = ({ onHireMeClick }) => {
             </div>
 
             {/* 3. Bottom Glass Pill Button Overlay (Portfolio / Hire me - Shifted up to bottom-2 to prevent cropping) */}
-            <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 flex items-center p-1 bg-white/10 border border-white/20 rounded-full shadow-2xl backdrop-blur-md">
+            <div className="absolute -bottom-12 left-1/2 transform -translate-x-1/2 z-20 flex items-center p-1 bg-white/10 border border-white/20 rounded-full shadow-2xl backdrop-blur-md">
               <button
                 onClick={() => handleScrollTo("Portfolio")}
                 aria-label="Scroll to Portfolio section"
