@@ -197,9 +197,9 @@ const Hero = ({ onHireMeClick }) => {
           </div>
 
           {/* Symmetrical Portrait & Wide Orange Backdrop Arch (z-10 to overlay name slightly) */}
-          <div className="relative flex items-center justify-center select-none z-10 w-full">
+          <div className="relative flex items-center justify-center select-none z-10 w-full mb-10 lg:mb-0">
             {/* 1. Large Orange Backdrop Arch (Giant circle shifted down for wide circular curve, custom brand orange) */}
-            <div className="absolute overflow-hidden -bottom-20 left-1/2 transform -translate-x-1/2 w-[290px] h-[290px] sm:w-[340px] sm:h-[340px] md:w-[460px] md:h-[460px] lg:w-[500px] lg:h-[500px] rounded-full bg-[#ff8637] z-0 shadow-lg shadow-[#ff8637]/25" />
+            <div className="absolute overflow-hidden -bottom-6 lg:-bottom-20 left-1/2 transform -translate-x-1/2 w-[290px] h-[290px] sm:w-[340px] sm:h-[340px] md:w-[460px] md:h-[460px] lg:w-[500px] lg:h-[500px] rounded-full bg-[#ff8637] z-0 shadow-lg shadow-[#ff8637]/25" />
 
             {/* 2. Floating Transparent Portrait (No card container, no background capsule borders!) */}
             <div

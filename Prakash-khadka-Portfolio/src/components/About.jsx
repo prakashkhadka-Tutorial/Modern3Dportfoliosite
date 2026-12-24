@@ -93,13 +93,10 @@ const About = () => {
                 key={activeTab}
                 src={getTabImage()}
                 alt={`Prakash Khadka - ${activeTab === "intro" ? "Creative Developer Profile" : activeTab === "experience" ? "Career Experience and Timeline" : "Core Strengths and Execution"}`}
-                className={`object-contain relative z-10 filter transition-all duration-500 ease-out origin-bottom animate-fadeIn ${
+                className={`object-contain object-bottom relative z-10 filter transition-all duration-500 ease-out origin-bottom animate-fadeIn ${
                   activeTab === "intro"
-                    ? undefined
-                    : { scale: "1.4", transformOrigin: "bottom" }
-                }
-                    ? "w-full h-full scale-[1.25] translate-y-[8%] group-hover:scale-[1.3]"
-                    : "w-[90%] lg:w-full h-[90%] lg:h-[95%] group-hover:scale-105"
+                    ? "w-full h-full lg:scale-[1.25] lg:translate-y-[8%] lg:group-hover:scale-[1.3]"
+                    : "w-full h-[95%] lg:scale-[1.4]"
                 }`}
               />
             </div>
