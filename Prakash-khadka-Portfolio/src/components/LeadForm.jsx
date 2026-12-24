@@ -193,7 +193,7 @@ Reply-To Email: ${clientEmail}`;
           </div>
           <h3 className="text-2xl font-black uppercase text-white mb-2">Thank you!</h3>
           <p className="text-zinc-400 text-xs font-semibold max-w-sm mb-8 leading-relaxed font-sans">
-            Your project inquiry has been sent successfully. Piyush will review your requirements and reach out to you shortly!
+            Your project inquiry has been sent successfully. Prakash will review your requirements and reach out to you shortly!
           </p>
           <button
             onClick={() => {
@@ -387,7 +387,7 @@ Reply-To Email: ${clientEmail}`;
               {emailInputOpen ? (
                 <div className="mt-4 border-t border-white/5 pt-4 animate-fadeIn">
                   <label className="block text-[10px] font-black uppercase tracking-wider text-zinc-500 mb-2">
-                    Where should Piyush reply to you?
+                    Where should Prakash reply to you?
                   </label>
                   <div className="flex gap-2">
                     <input

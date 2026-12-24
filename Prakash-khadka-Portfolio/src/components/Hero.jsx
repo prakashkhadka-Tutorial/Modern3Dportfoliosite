@@ -208,11 +208,13 @@ const Hero = ({ onHireMeClick }) => {
               style={{ filter: "drop-shadow(0 0 14px rgba(255,255,255,0.8))" }}
             >
               <img
+                loading="eager"
+                fetchPriority="high"
                 src="/prakash_portrait.png"
                 alt="Prakash Khadka - Creative Developer, Marketing Strategist and Video Editor"
                 className="w-full h-full object-contain object-bottom"
                 style={{
-                  transform: "translateY(-40px) scale(1.05)",
+                  transform: "translateY(0px) scale(1.05)",
                   transformOrigin: "bottom",
                   maskImage:
                     "linear-gradient(to bottom, black 55%, transparent 65%), radial-gradient(ellipse 30% 40% at 50% 60%, black 55%, transparent 100%)",
