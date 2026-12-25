@@ -73,28 +73,30 @@ const Welcome = ({ testimonials }) => {
     return name.slice(0, 2).toUpperCase();
   };
 
-  const renderCard = (card, idx) => (
-    <div 
-      key={idx}
-      className="flex-shrink-0 w-80 md:w-96 p-6 mx-4 rounded-3xl bg-white/70 border border-zinc-200/50 shadow-lg shadow-zinc-100/10 hover:shadow-xl hover:shadow-zinc-200/20 hover:-translate-y-1 transition-all duration-300 backdrop-blur-md select-none text-left"
-    >
-      <div className="flex items-center gap-3 mb-4">
-        {/* Circular badge with initials */}
-        <div className="w-12 h-12 rounded-full bg-zinc-950 text-white flex items-center justify-center font-black text-xs uppercase tracking-wider border-2 border-yellow-500 flex-shrink-0">
-          {getInitials(card.name)}
-        </div>
-        <div>
-          <div className="flex items-center gap-1.5">
-            <h4 className="font-black text-sm text-zinc-950 uppercase tracking-tight whitespace-normal">{card.name}</h4>
+  const renderCard = (card, idx) => {
+    return (
+      <div
+        key={idx}
+        className="flex-shrink-0 w-80 md:w-96 p-6 mx-4 rounded-3xl bg-white border border-zinc-200/50 shadow-lg shadow-zinc-100/10 hover:shadow-xl hover:shadow-zinc-200/20 hover:-translate-y-1 transition-transform duration-300 select-none text-left"
+      >
+        <div className="flex items-center gap-3 mb-4">
+          {/* Circular badge with initials */}
+          <div className="w-12 h-12 rounded-full bg-zinc-950 text-white flex items-center justify-center font-black text-xs uppercase tracking-wider border-2 border-yellow-500 flex-shrink-0">
+            {getInitials(card.name)}
           </div>
-          <p className="text-xs text-zinc-500 font-medium whitespace-normal">{card.role}</p>
+          <div>
+            <div className="flex items-center gap-1.5">
+              <h4 className="font-black text-sm text-zinc-950 uppercase tracking-tight whitespace-normal">{card.name}</h4>
+            </div>
+            <p className="text-xs text-zinc-500 font-medium whitespace-normal">{card.role}</p>
+          </div>
         </div>
+        <p className="text-xs md:text-sm text-zinc-700 leading-relaxed font-sans font-medium whitespace-normal">
+          "{card.message}"
+        </p>
       </div>
-      <p className="text-xs md:text-sm text-zinc-700 leading-relaxed font-sans font-medium whitespace-normal">
-        "{card.message}"
-      </p>
-    </div>
-  );
+    );
+  };
 
   return (
     <div 

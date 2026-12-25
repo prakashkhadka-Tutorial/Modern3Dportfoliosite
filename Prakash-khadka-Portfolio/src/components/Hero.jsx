@@ -201,14 +201,12 @@ const Hero = ({ onHireMeClick }) => {
             {/* Portrait */}
             <div
               ref={photoRef}
-              className="relative w-[280px] sm:w-[320px] md:w-[360px] aspect-[3/4] pointer-events-none"
+              className="relative mx-auto mt-16 md:mt-20 mb-10 mb-16 w-[230px] sm:w-[260px] md:w-[280px] aspect-square"
             >
               <img
-                loading="eager"
-                fetchPriority="high"
                 src="/image.png"
-                alt="Prakash Khadka - Creative Developer, Marketing Strategist and Video Editor"
-                className="w-full h-full object-cover object-top rounded-[32px] shadow-2xl"
+                alt="Prakash Khadka"
+                className="w-full h-full object-cover object-top rounded-full"
               />
             </div>
 
@@ -217,14 +215,14 @@ const Hero = ({ onHireMeClick }) => {
               <button
                 onClick={() => handleScrollTo("Portfolio")}
                 aria-label="Scroll to Portfolio section"
-                className="px-6 py-3 bg-[#f97316] hover:bg-[#ea580c] text-white font-black text-xs uppercase tracking-widest rounded-full shadow-md shadow-[#f97316]/20 transition-all duration-300 active:scale-[0.96] cursor-pointer whitespace-nowrap"
+                className="px-8 py-3 rounded-full bg-[#f97316] hover:bg-[#ea580c] text-white font-black text-xs uppercase tracking-wider whitespace-nowrap cursor-pointer transition-all duration-300 hover:-translate-y-1 hover:shadow-lg active:-translate-y-1 active:scale-[0.96]"
               >
                 Portfolio ↗
               </button>
               <button
                 onClick={onHireMeClick}
                 aria-label="Hire Prakash Khadka"
-                className="px-6 py-3 text-white font-black text-xs uppercase tracking-widest hover:text-[#f97316] transition-all duration-300 active:scale-[0.96] cursor-pointer whitespace-nowrap"
+                className="px-8 py-3 rounded-full bg-gray-900 hover:bg-[#f97316] text-white font-black text-xs uppercase tracking-wider whitespace-nowrap cursor-pointer transition-all duration-300 hover:-translate-y-1 hover:shadow-lg active:bg-[#f97316] active:-translate-y-1 active:scale-[0.96]"
               >
                 Hire me
               </button>
