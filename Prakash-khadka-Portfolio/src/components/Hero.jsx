@@ -198,30 +198,17 @@ const Hero = ({ onHireMeClick }) => {
 
           {/* Symmetrical Portrait & Wide Orange Backdrop Arch (z-10 to overlay name slightly) */}
           <div className="relative flex items-center justify-center select-none z-10 w-full mb-10 lg:mb-0">
-            {/* 1. Large Orange Backdrop Arch (Giant circle shifted down for wide circular curve, custom brand orange) */}
-            <div className="absolute overflow-hidden -bottom-6 lg:-bottom-20 left-1/2 transform -translate-x-1/2 w-[290px] h-[290px] sm:w-[340px] sm:h-[340px] md:w-[460px] md:h-[460px] lg:w-[500px] lg:h-[500px] rounded-full bg-[#ff8637] z-0 shadow-lg shadow-[#ff8637]/25" />
-
-            {/* 2. Floating Transparent Portrait (No card container, no background capsule borders!) */}
+            {/* Portrait */}
             <div
               ref={photoRef}
-              className="relative w-[280px] h-[300px] sm:w-[320px] sm:h-[340px] md:w-[420px] md:h-[440px] lg:w-[460px] lg:h-[480px] z-10 flex items-end justify-center pointer-events-none"
-              style={{ filter: "drop-shadow(0 0 14px rgba(255,255,255,0.8))" }}
+              className="relative w-[280px] sm:w-[320px] md:w-[360px] aspect-[3/4] pointer-events-none"
             >
               <img
                 loading="eager"
                 fetchPriority="high"
-                src="/prakash_portrait.png"
+                src="/image.png"
                 alt="Prakash Khadka - Creative Developer, Marketing Strategist and Video Editor"
-                className="w-full h-full object-contain object-bottom"
-                style={{
-                  transform: "translateY(0px) scale(1.05)",
-                  transformOrigin: "bottom",
-                  maskImage:
-                    "linear-gradient(to bottom, black 55%, transparent 65%), radial-gradient(ellipse 30% 40% at 50% 60%, black 55%, transparent 100%)",
-                  WebkitMaskImage:
-                    "linear-gradient(to bottom, black 55%, transparent 65%), radial-gradient(ellipse 30% 40% at 50% 60%, black 55%, transparent 100%)",
-                  filter: "brightness(1.05) contrast(1.15) saturate(1.1)",
-                }}
+                className="w-full h-full object-cover object-top rounded-[32px] shadow-2xl"
               />
             </div>
 
