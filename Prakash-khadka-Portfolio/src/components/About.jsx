@@ -90,14 +90,9 @@ const About = () => {
               {/* Subtle accent glow behind the cutout */}
               <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full bg-yellow-400/5 blur-[50px] pointer-events-none z-0" />
               <img
-                key={activeTab}
-                src={getTabImage()}
-                alt={`Prakash Khadka - ${activeTab === "intro" ? "Creative Developer Profile" : activeTab === "experience" ? "Career Experience and Timeline" : "Core Strengths and Execution"}`}
-                className={`object-contain object-bottom relative z-10 filter transition-all duration-500 ease-out origin-bottom animate-fadeIn ${
-                  activeTab === "intro"
-                    ? "w-full h-full lg:scale-[1.25] lg:translate-y-[8%] lg:group-hover:scale-[1.3]"
-                    : "w-full h-[95%] lg:scale-[1.4]"
-                }`}
+                src="/image.png"
+                alt="Prakash Khadka"
+                className="absolute inset-0 w-full h-full object-cover object-top z-10"
               />
             </div>
           </div>
